@@ -1,0 +1,1 @@
+Cette application permet de simuler des investissements en bourse en se créant un portefeuille d'action virtuel. Investir sur des valeurs boursières sans prise de risque. Bénéficier d'un suivi précis de la valeur et du contenu  du portefeuille. 
