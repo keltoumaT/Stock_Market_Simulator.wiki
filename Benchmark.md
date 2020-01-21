@@ -6,7 +6,6 @@
 
 Boursorama, BNP Paribas et BourseDirect proposent tous les trois des simulateurs d'investissement en bourse.
 
-Dans les trois cas, il s'agit d'un service proposé en complément de leur activité principale. 
 
 <img src="https://github.com/keltoumaT/Stock_Market_Simulator/blob/master/wiki_assets/Boursorama_2014.png" width="40%">
 
@@ -21,6 +20,9 @@ Dans le cas de la BNP Paribas, on sort du cadre strictement bancaire. La proposi
 <img src="https://github.com/keltoumaT/Stock_Market_Simulator/blob/master/wiki_assets/bourse_direct.png" width="40%">
 
 En ce qui concerne Bourse Direct, le seul courtier de ce benchmark,si l'activité principale est effectivement l'investissement en bourse, le service de portefeuille virtuel reste marginal comparé à l'ensemble des services proposés par le courtier. 
+
+
+Dans les trois cas, il s'agit d'un service proposé en complément de leur activité principale. 
 
 ***
 
