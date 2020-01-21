@@ -2,9 +2,11 @@
 
 ## Deux grands acteurs de la banque et un courtier en ligne
 
+Boursorama, BNP Paribas et BourseDirect proposent tous les trois des simulateurs d'investissement en bourse.
+
 ### Les deux acteurs de la banque
 
-Boursorama, BNP Paribas et BourseDirect proposent tous les trois des simulateurs d'investissement en bourse.
+
 
 
 <img src="https://github.com/keltoumaT/Stock_Market_Simulator/blob/master/wiki_assets/Boursorama_2014.png" width="40%">
