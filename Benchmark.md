@@ -29,3 +29,7 @@ Dans les trois cas, il s'agit d'un service proposé en complément de leur activ
 ***
 
 # Le positionnement du Stock Market Simulator
+
+## Le portefeuille virtuel comme service principal
+
+## Une utilisation intuitive pour une concentration sur l'essentiel : l'entrainement à l'investissement en bourse
