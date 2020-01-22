@@ -32,4 +32,11 @@ Dans les trois cas, il s'agit d'un service proposé en complément de leur activ
 
 ## Le portefeuille virtuel comme service principal
 
+L'objectif est de proposer un outil dont le seul rôle est de permettre de simuler un investissement en bourse. Les fonctionnalités associées viendront en renfort de cet objectif. 
+
+La cible est la personne qui débute en finance boursière et souhaite s'entrainer, pratiquer ces stratégies. 
+
 ## Une utilisation intuitive pour une concentration sur l'essentiel : l'entrainement à l'investissement en bourse
+
+Pour permettre à l'utilisateur d'utiliser cet outil, il apparaît important qu'il bénéficie d'une très bonne ergonomie. 
+Cela permettra à l'utilisateur de se concentrer sur ses investissements virtuels. 
