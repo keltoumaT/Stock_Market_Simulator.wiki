@@ -26,6 +26,9 @@ En ce qui concerne Bourse Direct, le seul courtier de ce benchmark,si l'activit�
 
 Dans les trois cas, il s'agit d'un service proposé en complément de leur activité principale. 
 
+<img src="https://github.com/keltoumaT/Stock_Market_Simulator/blob/master/wiki_assets/benchmark.png" >
+
+
 ***
 
 # Le positionnement du Stock Market Simulator
