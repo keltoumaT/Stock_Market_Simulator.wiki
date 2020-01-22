@@ -2,7 +2,7 @@
 
 ## Front
 
-Parmi les trois grands frameworks et libraries disponibles pour du front web, on retrouve : VueJS, ReactJS et Angular. 
+Parmi l'ensemble de frameworks et libraries disponibles pour du front web, on retrouve notamment : VueJS, ReactJS et Angular. 
 
 Il a été fait ici le choix d'utiliser la librairie ReactJS. Cette dernière offre de meilleures performances et plus de flexibilité qu'un framework comme Angular, lequel est plus destiné à de larges applications UI. 
 
