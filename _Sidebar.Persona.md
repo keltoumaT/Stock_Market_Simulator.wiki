@@ -1,1 +1,0 @@
-<img src="https://github.com/keltoumaT/Stock_Market_Simulator/blob/master/wiki_assets/james_persona_screen.png>
